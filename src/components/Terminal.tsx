@@ -53,7 +53,7 @@ function run(raw: string): ReactNode | 'clear' {
     case 'stack':
       return skillGroups.map((g) => `${g.name}: ${g.skills.map((s) => s.name).join(', ')}`).join('\n')
     case 'contact':
-      return `email     ${site.email}\nlinkedin  ${site.linkedin.replace('https://', '')}\ngithub    ${site.github.replace('https://', '')}`
+      return `email     ${site.email}\nphone     ${site.phone}\nlinkedin  ${site.linkedin.replace('https://', '')}\ngithub    ${site.github.replace('https://', '')}`
     case 'resume':
       return 'downloading Gautham_N_Holla_CV.pdf …'
     case 'clear':
