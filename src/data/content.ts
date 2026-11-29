@@ -21,7 +21,7 @@ export const site = {
   phoneHref: 'tel:+966565875631',
   linkedin: 'https://linkedin.com/in/gauthamnholla',
   github: 'https://github.com/gauthamnholla',
-  portfolio: 'https://gautham-portfolio.pages.dev',
+  portfolio: 'https://gauthamnholla-portfolio.vercel.app',
   resume: '/Gautham_N_Holla_CV.pdf',
   availability: 'Available for opportunities',
   headline: ['Building ideas', 'into digital reality.'],
