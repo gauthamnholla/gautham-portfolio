@@ -35,3 +35,17 @@ All copy lives in `src/data/content.ts`. Screenshots are in `public/work/` and t
 - "2,517 products across 16 brands" was read from the live Wider Universal catalogue on 28 Nov 2026.
 
 `review-screenshots/` holds the approval screenshots. Nothing has been deployed.
+
+## Deploy (Firebase Hosting)
+1. Create a Firebase project in the console. Its project ID becomes the free address `https://<project-id>.web.app`.
+2. Put that project ID in `.firebaserc`, replacing `REPLACE-WITH-FIREBASE-PROJECT-ID`.
+3. Sign in once with `npx firebase-tools login`.
+4. Build and deploy:
+   ```
+   npm ci
+   npm run build
+   npx firebase-tools deploy --only hosting
+   ```
+
+- **Security headers and CSP:** set in `firebase.json`. The CSP applies only to the page, so the browser PDF viewer keeps working for the CV and manuals.
+- **Site address:** once the project ID or custom domain is known, add it back as `<link rel="canonical">`, `og:url` and the JSON-LD `url` in `index.html`, set `site.portfolio` in `src/data/content.ts`, and optionally add a sitemap.

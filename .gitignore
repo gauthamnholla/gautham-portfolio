@@ -12,3 +12,7 @@ _src
 review-screenshots/
 .claude/
 SECURITY-AUDIT-REPORT.md
+
+# Firebase local state
+.firebase/
+firebase-debug.log
