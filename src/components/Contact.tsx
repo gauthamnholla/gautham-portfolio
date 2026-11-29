@@ -13,11 +13,11 @@ export default function Contact() {
     }
   }
 
-  const channels = [
+  const channels: { k: string; v: string; href?: string; cta: string; ext?: boolean }[] = [
     { k: 'email', v: 'Send a message', href: `mailto:${site.email}`, cta: 'Email me' },
     { k: 'linkedin', v: 'in/gauthamnholla', href: site.linkedin, cta: 'Connect on LinkedIn', ext: true },
     { k: 'github', v: 'gauthamnholla', href: site.github, cta: 'GitHub', ext: true },
-    { k: 'phone', v: site.phone, href: site.phoneHref, cta: 'Call' },
+    { k: 'based in', v: site.location, cta: site.workStatus },
   ]
 
   return (
@@ -46,13 +46,23 @@ export default function Contact() {
         <ul className="channels">
           {channels.map((c) => (
             <li key={c.k} data-reveal>
-              <a href={c.href} {...(c.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="channel glass">
-                <span className="mono channel__k">{c.k}</span>
-                <span className="channel__v">{c.v}</span>
-                <span className="channel__cta">
-                  {c.cta} <span aria-hidden="true">{c.ext ? '↗' : '→'}</span>
-                </span>
-              </a>
+              {c.href ? (
+                <a href={c.href} {...(c.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="channel glass">
+                  <span className="mono channel__k">{c.k}</span>
+                  <span className="channel__v">{c.v}</span>
+                  <span className="channel__cta">
+                    {c.cta} <span aria-hidden="true">{c.ext ? '↗' : '→'}</span>
+                  </span>
+                </a>
+              ) : (
+                <div className="channel channel--info glass">
+                  <span className="mono channel__k">{c.k}</span>
+                  <span className="channel__v">{c.v}</span>
+                  <span className="channel__cta channel__cta--info">
+                    <i aria-hidden="true" /> {c.cta}
+                  </span>
+                </div>
+              )}
             </li>
           ))}
           <li data-reveal>

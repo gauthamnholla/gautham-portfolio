@@ -2289,3 +2289,22 @@ pre {
 .footer__exit i {
   font-style: normal;
 }
+
+/* Contact: non-link info card (availability) */
+.channel--info:hover {
+  border-color: var(--line);
+  transform: none;
+}
+.channel__cta--info {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+}
+.channel__cta--info i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--volt);
+  box-shadow: 0 0 0 3px rgba(200, 255, 62, 0.15);
+}
