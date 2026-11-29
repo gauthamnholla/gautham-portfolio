@@ -35,3 +35,16 @@ All copy lives in `src/data/content.ts`. Screenshots are in `public/work/` and t
 - "2,517 products across 16 brands" was read from the live Wider Universal catalogue on 28 Nov 2026.
 
 `review-screenshots/` holds the approval screenshots. Nothing has been deployed.
+
+## Deploy (Cloudflare Pages)
+Connect this GitHub repo under **Workers & Pages → Create → Pages → Connect to Git** with these settings:
+
+| Setting | Value |
+|---|---|
+| Framework preset | Vite |
+| Build command | `npm run build` |
+| Build output directory | `dist` |
+| Environment variable | `NODE_VERSION` = `22` (also pinned in `.nvmrc`) |
+
+- **Security headers and CSP:** set in `public/_headers`. Vite copies the file into `dist/`, and Cloudflare applies it.
+- **Site address:** `https://gautham-portfolio.pages.dev`. When a custom `.dev` domain is added, replace it in `index.html` (canonical, og:url, JSON-LD), `src/data/content.ts` (`site.portfolio`), `public/robots.txt` and `public/sitemap.xml`.
