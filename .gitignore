@@ -1,0 +1,14 @@
+node_modules
+dist
+_src
+
+# local secrets and keys (never publish)
+.env
+.env.*
+*.pem
+*.key
+
+# local-only working files (not part of the site)
+review-screenshots/
+.claude/
+SECURITY-AUDIT-REPORT.md
