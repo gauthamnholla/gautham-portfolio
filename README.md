@@ -38,7 +38,7 @@ All copy lives in `src/data/content.ts`. Screenshots are in `public/work/` and t
 
 ## Deploy (Firebase Hosting)
 1. Create a Firebase project in the console. Its project ID becomes the free address `https://<project-id>.web.app`.
-2. The project ID is set in `.firebaserc` (`gautham-portfolio-1184c`), and the site is at https://gautham-portfolio-1184c.web.app.
+2. The project ID is set in `.firebaserc` (`gautham-portfolio-1184c`). `firebase.json` deploys to the Hosting site `gauthamnholla`, so the address is https://gauthamnholla.web.app.
 3. Sign in once with `npx firebase-tools login`.
 4. Build and deploy:
    ```

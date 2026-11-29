@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gautham-portfolio-1184c.web.app/sitemap.xml
+Sitemap: https://gauthamnholla.web.app/sitemap.xml
