@@ -16,7 +16,7 @@ export const site = {
   roles: ['Vibe Coder', 'IT Specialist', 'AI-Powered Builder', 'Web Developer'],
   location: 'Riyadh, Saudi Arabia',
   timezone: 'Asia/Riyadh',
-  email: 'gauthamnholla@gmail.com',
+  email: 'gauthamnhollaa@gmail.com',
   phone: '+966 565 875 631',
   phoneHref: 'tel:+966565875631',
   linkedin: 'https://linkedin.com/in/gauthamnholla',
