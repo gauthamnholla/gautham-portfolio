@@ -12,7 +12,7 @@
 export const site = {
   name: 'Gautham N Holla',
   shortName: 'Gautham',
-  title: 'Regional IT Support Specialist',
+  title: 'Junior IT Support Engineer',
   roles: ['Vibe Coder', 'IT Specialist', 'AI-Powered Builder', 'Web Developer'],
   location: 'Riyadh, Saudi Arabia',
   timezone: 'Asia/Riyadh',

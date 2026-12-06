@@ -2289,3 +2289,10 @@ pre {
 .footer__exit i {
   font-style: normal;
 }
+
+/* Phones: the decorative floating chips overlapped the profile card's status line */
+@media (max-width: 760px) {
+  .hero__stage {
+    display: none;
+  }
+}
